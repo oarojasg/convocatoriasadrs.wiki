@@ -1,5 +1,3 @@
-# ADR 01 – Selección de topología backend.
-
 # Status
 
 Aprobado.
