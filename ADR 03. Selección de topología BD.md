@@ -6,7 +6,7 @@ Aprobado.
 
 El planteamiento del MVP, el caso de estudio y el análisis quantum derivan en el diseño de la topología inicial para el aplicativo. El primer insumo implica un desarrollo simple con el fin de mostrar el prototipo lo más pronto posible, ejecutar de experimento de hipótesis y medir resultados. Previamente, las ADR 01y ADR 02 priorizaron una topología monolítica.
 
-Por su parte, los otros dos insumos promueven una topología distribuída con particionamiento físico de base de datos para cada servicio.
+Por su parte, los otros dos insumos promueven una topología distribuida con particionamiento físico de base de datos para cada servicio.
 
 # Decisión
 

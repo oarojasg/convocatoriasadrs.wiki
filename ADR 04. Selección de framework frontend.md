@@ -8,7 +8,7 @@ Con la topología básica definida para el frontend, se requiere determinar su f
 
 # Decisión
 
-Se decide usar la librería React.js por el nivel de investigación realizado hasta ahora para su implementación en futuros proyectos. Su punto fuerte es la modularidad, porque permite emplear una arquitectura basada en componentes. También es una librería madura, flexible y de uso común en proyectos actuales a nivel mundial. Dado el requerimiento de modularidad y bajo acople, este framework se ajusta al proyecto.
+Se decide usar la librería React.js por el nivel de investigación realizado hasta ahora para su implementación en futuros proyectos. Su punto fuerte es el modularidad, porque permite emplear una arquitectura basada en componentes. También es una librería madura, flexible y de uso común en proyectos actuales a nivel mundial. Dado el requerimiento de modularidad y bajo acople, este framework se ajusta al proyecto.
 
 # Consecuencias
 
